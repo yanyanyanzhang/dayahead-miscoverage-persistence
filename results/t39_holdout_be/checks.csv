@@ -1,0 +1,41 @@
+﻿market,base,check,max_diff,status,info_set,idx,family
+BE,lear_qra,lag1：γ_lag = 0 与 hour_only,0.0,一致,,,
+BE,lear_qra,lu.npz,,无 lu.npz，未核对（没有带 lu.npz 的运行目录：先运行 bench_deep.py --market BE --base lear_qra --period test --save-lu）,,,
+BE,lear_qra,常数选择 = 任务 33 配置行,0.0,一致,snapshot,,
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,0.0,hour
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,1.0,hour
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,4.0,hour
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,49.0,gd
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,50.0,gd
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,93.0,nested
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,99.0,nested
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,105.0,nested
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,106.0,nested
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,112.0,nested
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,113.0,nested
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,117.0,nested
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,124.0,nested
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,148.0,aci
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,183.0,agaci
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,184.0,lag1
+BE,lear_qra,重算区间 = 任务 33 逐日数组,,一致,,191.0,lag1
+BE,tft_full,lag1：γ_lag = 0 与 hour_only,0.0,一致,,,
+BE,tft_full,lu.npz：rolling_cqr_asym,0.0,一致,,,
+BE,tft_full,lu.npz：aci_asym,0.0,一致,,,
+BE,tft_full,lu.npz：brusaferri,0.0,一致,,,
+BE,tft_full,lu.npz：cpid_tuned,0.0,一致,,,
+BE,tft_full,常数选择 = 任务 33 配置行,0.0,一致,snapshot,,
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,2.0,hour
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,3.0,hour
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,22.0,shared
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,28.0,shared
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,34.0,shared
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,37.0,shared
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,97.0,nested
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,99.0,nested
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,117.0,nested
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,148.0,aci
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,183.0,agaci
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,190.0,lag1
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,197.0,lag1
+BE,tft_full,重算区间 = 任务 33 逐日数组,,一致,,211.0,lag1

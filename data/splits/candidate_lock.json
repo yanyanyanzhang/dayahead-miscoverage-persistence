@@ -1,0 +1,31 @@
+{
+  "market": "DE",
+  "score": "scaled",
+  "main": "mgoqt_dual_asym",
+  "methods": [
+    "rolling_cqr",
+    "aci",
+    "rolling_cqr_asym",
+    "aci_asym",
+    "mondrian_asym",
+    "mondrian_vol_asym",
+    "mondrian_ramp_asym",
+    "mondrian_netimp_asym",
+    "shrink_asym",
+    "mgoqt_asym",
+    "mgoqt_pooled_asym",
+    "mgoqt_dual_asym",
+    "mvp_hourly_asym",
+    "mvp_pooled_asym"
+  ],
+  "params_file": "data\\splits\\exp1_calib_DE_scaled.json",
+  "params_sha": "d97c1066f4c58a59",
+  "sources": {
+    "exp1.py": "b7163b20f18726cb",
+    "calib.py": "dc9028a10b99aac3",
+    "evalstats.py": "056ae8170c55868b",
+    "make_table1.py": "2dc9dd7a022f64d0"
+  },
+  "frozen_at": "2026-09-23T15:46:53",
+  "note": "v9 R12：候选方法集冻结；此后不增加变体、不改方法代码；其他市场用同一代码独立选参复验"
+}

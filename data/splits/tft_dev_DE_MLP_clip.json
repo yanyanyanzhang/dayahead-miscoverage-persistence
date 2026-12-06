@@ -1,0 +1,245 @@
+{
+  "market": "DE",
+  "kind": "MLP",
+  "info_set": "snapshot",
+  "chosen": {
+    "lookback": 168,
+    "heads": 4,
+    "lam": 0.05,
+    "price_transform": false,
+    "revin": true,
+    "input_clip": 10.0,
+    "d": 128,
+    "dropout": 0.2,
+    "lr": 0.0003
+  },
+  "criterion": "mean pinball over 7 quantiles, original scale, 2020H1, mean of 3 seeds",
+  "fit": [
+    "2015-04-01",
+    "2019-09-30"
+  ],
+  "val": [
+    "2019-10-01",
+    "2019-12-31"
+  ],
+  "eval": [
+    "2020-01-01",
+    "2020-06-30"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "seeds_stage2": null,
+  "stages": {
+    "stage1": [
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "input_clip": 10.0,
+          "d": 128,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.8955161652436492,
+        "pinball_sd": 0.01557472897429317,
+        "cov90": 0.8271124341653309,
+        "best_epoch": 14.666666666666666
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "input_clip": 10.0,
+          "d": 32,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.8966989191980271,
+        "pinball_sd": 0.011552657621724655,
+        "cov90": 0.8408518433707352,
+        "best_epoch": 22.666666666666668
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "input_clip": 10.0,
+          "d": 64,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.9221231012547965,
+        "pinball_sd": 0.016016260022727626,
+        "cov90": 0.8300893061598352,
+        "best_epoch": 13.333333333333334
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "input_clip": 10.0,
+          "d": 32,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.9270965272601437,
+        "pinball_sd": 0.015572220362752756,
+        "cov90": 0.8103961529654224,
+        "best_epoch": 29.333333333333332
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "input_clip": 10.0,
+          "d": 32,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.9293945054660145,
+        "pinball_sd": 0.02327201590375584,
+        "cov90": 0.8195557591023587,
+        "best_epoch": 39.0
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "input_clip": 10.0,
+          "d": 64,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.9320326608643533,
+        "pinball_sd": 0.03743492075112485,
+        "cov90": 0.8105488130677049,
+        "best_epoch": 24.333333333333332
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "input_clip": 10.0,
+          "d": 32,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.9342529970962398,
+        "pinball_sd": 0.008305747042178032,
+        "cov90": 0.8063506602549424,
+        "best_epoch": 16.333333333333332
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "input_clip": 10.0,
+          "d": 128,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.9348963361859305,
+        "pinball_sd": 0.04166221329597872,
+        "cov90": 0.7829936646057553,
+        "best_epoch": 11.333333333333334
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "input_clip": 10.0,
+          "d": 64,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.9678308869223299,
+        "pinball_sd": 0.07949888505209325,
+        "cov90": 0.8199374093580643,
+        "best_epoch": 14.0
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "input_clip": 10.0,
+          "d": 64,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.9695529868796212,
+        "pinball_sd": 0.025859444820119332,
+        "cov90": 0.778871841844134,
+        "best_epoch": 13.333333333333334
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "input_clip": 10.0,
+          "d": 128,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.9883575665240002,
+        "pinball_sd": 0.03871680494440888,
+        "cov90": 0.8070376307152126,
+        "best_epoch": 11.666666666666666
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "input_clip": 10.0,
+          "d": 128,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 1.018025850406776,
+        "pinball_sd": 0.015903046815383876,
+        "cov90": 0.7407068162735668,
+        "best_epoch": 12.666666666666666
+      }
+    ]
+  },
+  "frozen_at": "2026-09-29T16:01:12",
+  "note": "v9.4 R31：网络开发期选参结果；写出后不改写"
+}

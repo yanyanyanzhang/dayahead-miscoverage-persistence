@@ -1,0 +1,46 @@
+# 方案A 时段划分（冻结版 v1）
+# 全部为「本地交付日」，区间左闭右开 [start, end)。DE 与 ES 相同。
+# 修改本文件 = 修改实验设计，需同步改论文第七节并记录原因。
+
+data_start:
+  DE: "2015-01-05"          # 2015-01-01..04 平台无价格
+  ES: "2015-01-01"
+
+# 事前输入特征中最长的回看窗口是 90 天（u_high_90d），因此先留一个季度暖机。
+# 365 天窗口只用于分组阈值，分组从 dev_calib 才开始用，届时历史已足够。
+feature_warmup: ["2015-01-01", "2015-04-01"]
+
+phases:
+  train_initial: ["2015-04-01", "2020-01-01"]   # 初始训练；2018-10-01 前为 DE-AT-LU 价区
+  dev_network:   ["2020-01-01", "2020-07-01"]   # 选网络结构、损失权重、价格变换、风险头规则
+  dev_calib:     ["2020-07-01", "2021-01-01"]   # 选校准器超参数（桶数、学习率、n_min、κ）
+  warmup:        ["2021-01-01", "2021-07-01"]   # 在线状态暖启动，不计入结果
+  test:          ["2021-07-01", "2025-10-01"]   # 最终样本外测试，任何选择都不得参考
+
+# 在线协议
+online:
+  retrain: monthly                 # 每月初用截至上月末已公布的数据重训
+  train_window: expanding          # 从 train_initial 起点扩展；DE 加 zone_regime 虚拟变量
+  early_stop_valid_months: 3       # 每次重训用训练窗口最后 3 个月做早停
+  first_oos_month: "2020-07-01"    # 从 dev_calib 起所有预测都按在线协议生成并保存
+  calibrator_state_from: "2020-07-01"   # 超参数定好后，从 dev_calib 起重新累积状态（共 12 个月）
+  hyperparams_frozen_after: dev_calib
+
+# 结果分段报告（test 内部）
+report_subperiods:
+  crisis_onset:   ["2021-07-01", "2022-01-01"]
+  crisis_peak:    ["2022-01-01", "2023-01-01"]
+  normalization:  ["2023-01-01", "2024-01-01"]
+  negprice_era:   ["2024-01-01", "2025-10-01"]
+
+market_regimes:
+  ES:
+    iberian_cap:  ["2022-06-15", "2024-01-01"]   # RDL 10/2022 与 RDL 3/2023
+
+sensitivity:
+  de_lu_only_train_from: "2018-10-01"   # 仅用 DE-LU 价区数据训练
+  spike_window_days: 365                # 尖峰阈值稳健性检验（主定义为 90 天）
+
+extension:
+  quarterhourly_from: "2025-10-01"      # SDAC 15 分钟 MTU，首个交付日
+  quarterhourly_to:   "2026-10-01"      # 扩展段终点，整 12 个月（左闭右开）

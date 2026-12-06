@@ -1,0 +1,140 @@
+{
+  "at": "2026-10-15T10:47:57",
+  "script": "posthoc.run",
+  "task": "t29_v12_checks",
+  "refs": "v9.33 R119",
+  "argv": [
+    "--protocol",
+    "docs/protocol_v9.33.md",
+    "--tasks",
+    "29",
+    "--markets",
+    "DE",
+    "ES",
+    "FR"
+  ],
+  "output": "data/meta/runs/posthoc/t29_v12_checks_20261015_104555_posthoc",
+  "protocol": {
+    "file": "docs/protocol_v9.33.md",
+    "sha256": "0aa1dd4b9a7a262592bd304ce1f3241f97d687496fe49996419bc68cdea3ec54",
+    "last_commit": "21425ed44918763f68027caad66327f8e55c38b4 2026-10-15T10:44:52+08:00"
+  },
+  "git_head": "21425ed44918763f68027caad66327f8e55c38b4",
+  "posthoc_dirty": false,
+  "dirty_files": [],
+  "sha256": {
+    "__init__.py": "88ee150cbd666460a57f6fbce942ff85d62c73806fee89a59316f6bd75c0e624",
+    "agaci.py": "2583ece8d173687e9b12789d5e127502a0f82aa8101fe22eed8512432cb27de6",
+    "common.py": "675417aeed91782e31209e57df561ab39fad0146ba7a70ff6ec1296feac05425",
+    "run.py": "d1f511d0897e400eedf6b48bca809ce1c4922e16754e281cf48facf6199d5248",
+    "sets.py": "f6332cc45833fb091323c4feda2d139734e667bd1eb12a1590a84252548652ea",
+    "t01_cache_inventory.py": "b2a61aeb0d0568b89754b1b3e2d07a72080da1d33eadbc29c2c49ead5f9f065a",
+    "t02_grid_ci.py": "9b994418322aed5ecccae3330a07a8bcf6aaa586da7af75734821a9bad2badf0",
+    "t03_conservative.py": "8b7efe3fdbf1e4bc31770104d11252fce943bfeed063b3930ccd7c5a46a919e6",
+    "t04_rule_groups.py": "5ff8e9d800f6babf45240638e56e9099bb9a269b090522ff06d3eeb1170f1f0b",
+    "t05_rescore.py": "6dcfc1f20f77720c3e74ad2fef339d2b771fba6321705b7cbc4059da33a555f2",
+    "t06_battery.py": "7bf6dee03b33eb9d499a4af32540a943646b7806b3053d86d40b979d8bd13968",
+    "t07_risk_ap.py": "ba0d280b8ad50c6c2dea15c57c27ee18c48dce8b0d364c6580a7fb7fc581e84d",
+    "t08_resummarize.py": "c71e7c58f3ecb6284f5f088e568a3f30eb7198b8f9366619510f357799818955",
+    "t10_sim_k5.py": "1cdfdf9c0cb5e174bd5f7c113651d419f4089b9cf416b5114afcd9314ab26be5",
+    "t11_block14.py": "360b8fdddacb6d0c62daef571e8f176af988b84fd8528d65c8fcbf8efdce0985",
+    "t12_mvp.py": "e8c82c3bdbd7029a998e0c07c70ecda49a71d2f2d0aae223c78efb6de17cbe2c",
+    "t13_descriptive.py": "f00b55d885ea9ed5f74db9e2871e179cfa6fe187ab382a3a1ddf7131f0cc8d6a",
+    "t14_trajectory.py": "e827a9d531642cdb7938946d1d9a0c5e81d45df8bd962d958ee5639450d1be35",
+    "t15_accuracy.py": "7f99ced98d66b50002fe925cb941223cf74c84f4c79fa80f1c66003d7b6ae8a2",
+    "t16_holm.py": "76e7b3b3ab232b888473eb494f83023fe2655319be17c0e5f4991be730851742",
+    "t17_battery_test.py": "b5a06a19c0f2af68a8169f86350ddc2c40e8b1c64451a1121204e4890387610d",
+    "t18_figures.py": "90d2ebcf6087d9cda0082e35a337ae33c8cc819f890d3400248d24ba16b567ca",
+    "t19_ddnn_diag.py": "7db34c08100bb2dcef9e9a6c4b5ca2464aaa586736d51c02dd9d6f7c23ec544b",
+    "t20_hour_only.py": "12d920053aaaf85945c4458d6bbf1af4af09ca88823f8e3924f6380760fb0e88",
+    "t21_hour_tuned.py": "f6357b6a8eceec74c7311b087b5f51e1c4cef136f5cfc15c4d1ccf46ccf024a3",
+    "t22_ddnn_pipeline.py": "30cf7d0ca0e05de74a3207562a517e0f95ce1a5cd564c0b575111f7d88f82bad",
+    "t23_temporal_effect.py": "6532bb4ac816de1658c19a1d22d7423e8ee54ea1199a5969524859d3847dcb18",
+    "t24_descriptive_checks.py": "38f50b55d6d624c84a281ee2b4567d3f116e5bc6894b503e48dbec89d4664d5c",
+    "t25_v11_figures.py": "1b41f478e6029c67e9364a7b6e615e4ff4e5e92338cb301777e3a03a3e2df46c",
+    "t26_ddnn_init.py": "402dad713eac18e4141bdf4ae405818c02750a1fdc29276609eb4e24b631c6f9",
+    "t27_v11_figs46.py": "61bd6306bccaf406f7f31c9f0b064b9ae8a4c8928b551f1ce071e9b1e2ad1951",
+    "t28_decomposition_checks.py": "fa86706daf8bd3fe51279c3f30a1785d9b4a2b4f2dafe497b4066b1c3ccd178e",
+    "t29_v12_checks.py": "edd7638450824b03151d13ec5ef384cbd44b9fe1aa533fabbce3df508cdc4a65",
+    "t30_conservative_structures.py": "9ddc5c6a27acd87c4ac4c76eb7a79b8105c97e17c2e5ab179fe737c411f8f622",
+    "t31_battery_structures.py": "014c8273685f4a4d92048274c4ea1f52b0755984da1c29e83f6c6041e30cd47b"
+  },
+  "note": "测试期打开后的事后修正 / 补充分析（v9.19）；原运行目录未改动",
+  "extra": {
+    "status": "ok",
+    "result": {
+      "n_rows": 120,
+      "verdict": {
+        "a_nested": {
+          "n": 14,
+          "n_nested_lower": 8,
+          "n_nested_higher": 0,
+          "wording": "adding state terms to shared feedback further lowers persistence",
+          "n_nested_gd5_le_1pp": 14,
+          "complementary_claim_allowed": true
+        },
+        "b_agaci": {
+          "n": 14,
+          "n_agaci_below_aci": 14,
+          "n_agaci_not_above_shared": 7,
+          "n_agaci_above_shared": 7,
+          "wording": "mixed: report by market and base forecaster",
+          "count_agaci_among_external_comparators": true
+        },
+        "c_bridge": {
+          "eligible": [
+            "DE/lear_qra",
+            "DE/ddnn_jsu",
+            "DE/tft_full",
+            "DE/tft_sg",
+            "DE/tcn_full",
+            "DE/mlp_full",
+            "ES/lear_qra",
+            "ES/ddnn_jsu",
+            "FR/lear_qra"
+          ],
+          "shared_closes_hv_gap": [
+            "DE/lear_qra",
+            "DE/tft_full",
+            "DE/tft_sg",
+            "DE/tcn_full",
+            "DE/mlp_full",
+            "ES/lear_qra",
+            "ES/ddnn_jsu",
+            "FR/lear_qra"
+          ],
+          "general_claim_allowed": true,
+          "wording": "pooled feedback also narrows the high-volatility shortfall"
+        },
+        "d_tuning": {
+          "by_market": [
+            {
+              "market": "DE",
+              "argmin_dev_lear": 0.1,
+              "argmin_test_tft": 0.2,
+              "test_faster": true,
+              "dev_is_range_005_02_pct": 0.5324111642527996
+            },
+            {
+              "market": "ES",
+              "argmin_dev_lear": 0.05,
+              "argmin_test_tft": 0.1,
+              "test_faster": true,
+              "dev_is_range_005_02_pct": 0.9005371382799554
+            },
+            {
+              "market": "FR",
+              "argmin_dev_lear": 0.05,
+              "argmin_test_tft": 0.2,
+              "test_faster": true,
+              "dev_is_range_005_02_pct": 2.238673454822915
+            }
+          ],
+          "n_markets_test_argmin_faster": 3,
+          "add_period_sentence": true,
+          "flat_claim_allowed": false
+        }
+      }
+    }
+  }
+}

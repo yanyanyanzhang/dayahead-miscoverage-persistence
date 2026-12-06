@@ -1,0 +1,157 @@
+{
+  "market": "DE",
+  "score": "scaled",
+  "method": "cpid (Brusaferri et al. 2025 OCQ)",
+  "chosen": {
+    "lr": 0.02,
+    "KI": 0.0
+  },
+  "fixed": {
+    "T_burnin": 7,
+    "Tin": 1000000000.0,
+    "delta": 0.05,
+    "warm": 182
+  },
+  "author_default": {
+    "lr": 0.01,
+    "KI": 10.0
+  },
+  "criterion": "mean interval score on dev_calib",
+  "tuned_on": [
+    "2020-07-01",
+    "2020-12-31"
+  ],
+  "grid": [
+    {
+      "params": {
+        "lr": 0.005,
+        "KI": 0.0
+      },
+      "is": 39.05628676628684,
+      "picp": 0.6539855072463768,
+      "mpiw": 10.45732325560521
+    },
+    {
+      "params": {
+        "lr": 0.005,
+        "KI": 10.0
+      },
+      "is": 32.48554938223333,
+      "picp": 0.8410326086956522,
+      "mpiw": 18.13821816290575
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "KI": 0.0
+      },
+      "is": 34.33721512352054,
+      "picp": 0.7672101449275363,
+      "mpiw": 13.931154145937407
+    },
+    {
+      "params": {
+        "lr": 0.01,
+        "KI": 10.0
+      },
+      "is": 32.44386632575195,
+      "picp": 0.8455615942028986,
+      "mpiw": 18.471465084481462
+    },
+    {
+      "params": {
+        "lr": 0.02,
+        "KI": 0.0
+      },
+      "is": 32.39464849559518,
+      "picp": 0.8355978260869565,
+      "mpiw": 17.720703488719103
+    },
+    {
+      "params": {
+        "lr": 0.02,
+        "KI": 10.0
+      },
+      "is": 32.604724454888895,
+      "picp": 0.8519021739130435,
+      "mpiw": 19.223860387883942
+    },
+    {
+      "params": {
+        "lr": 0.05,
+        "KI": 0.0
+      },
+      "is": 32.49841426875132,
+      "picp": 0.8759057971014492,
+      "mpiw": 21.583939526464633
+    },
+    {
+      "params": {
+        "lr": 0.05,
+        "KI": 10.0
+      },
+      "is": 33.002820211345906,
+      "picp": 0.8652626811594203,
+      "mpiw": 20.55183121824828
+    }
+  ],
+  "data": {
+    "qra_config_hash": "391b1aa4c135af74",
+    "panel_sha": "2807fc5b6a16144c",
+    "group_axes": {
+      "高波动": {
+        "col": "price_vol_h14",
+        "q": 0.8,
+        "dir": ">",
+        "skipped": false,
+        "window_days": 90,
+        "undecidable_rows": 888
+      },
+      "高残余负荷": {
+        "col": "residual_load_fc",
+        "q": 0.8,
+        "dir": ">",
+        "skipped": false,
+        "window_days": 365,
+        "undecidable_rows": 2184
+      },
+      "低残余负荷": {
+        "col": "residual_load_fc",
+        "q": 0.2,
+        "dir": "<",
+        "skipped": false,
+        "window_days": 365,
+        "undecidable_rows": 2184
+      },
+      "高爬坡": {
+        "col": "rl_ramp_abs",
+        "q": 0.8,
+        "dir": ">",
+        "skipped": false,
+        "window_days": 365,
+        "undecidable_rows": 2185
+      },
+      "高净进口": {
+        "col": "netpos_import_lag1d",
+        "q": 0.8,
+        "dir": ">",
+        "skipped": false,
+        "window_days": 90,
+        "undecidable_rows": 770
+      },
+      "[G_E] 实际尖峰": {
+        "col": "u_high_90d",
+        "undecidable_rows": 1440
+      },
+      "[G_E] 实际高净进口": {
+        "col": "netpos_import",
+        "window_days": 90,
+        "note": "与 G_D 高净进口同变量同窗口同分位，严格满足 G_D(d,h)=G_E(d-1,h)"
+      }
+    },
+    "eps": 0.0889,
+    "train_mad": 8.89
+  },
+  "frozen_at": "2026-09-23T21:13:45",
+  "note": "v9.1 R23：候选集冻结后新增的领域对照，不属于候选方法，不参与降级 B"
+}

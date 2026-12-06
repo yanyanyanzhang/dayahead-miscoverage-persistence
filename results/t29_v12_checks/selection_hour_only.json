@@ -1,0 +1,113 @@
+{
+  "DE": {
+    "gamma_hour": 0.1,
+    "log": [
+      {
+        "gamma_hour": 0.02,
+        "is": 32.67700996845471,
+        "extension": false
+      },
+      {
+        "gamma_hour": 0.05,
+        "is": 32.3205478805916,
+        "extension": false
+      },
+      {
+        "gamma_hour": 0.1,
+        "is": 32.149380986978755,
+        "extension": false
+      },
+      {
+        "gamma_hour": 0.2,
+        "is": 32.17868529994964,
+        "extension": false
+      },
+      {
+        "gamma_hour": 0.5,
+        "is": 33.40759759207334,
+        "extension": false
+      }
+    ],
+    "tuned_on": [
+      "2020-07-01",
+      "2020-12-31"
+    ],
+    "tuned_market": "DE",
+    "market": "DE",
+    "copied_from": null
+  },
+  "ES": {
+    "gamma_hour": 0.05,
+    "log": [
+      {
+        "gamma_hour": 0.02,
+        "is": 18.45136970030289,
+        "extension": false
+      },
+      {
+        "gamma_hour": 0.05,
+        "is": 18.34368396510904,
+        "extension": false
+      },
+      {
+        "gamma_hour": 0.1,
+        "is": 18.370663930485755,
+        "extension": false
+      },
+      {
+        "gamma_hour": 0.2,
+        "is": 18.50887565174355,
+        "extension": false
+      },
+      {
+        "gamma_hour": 0.5,
+        "is": 18.95861743283915,
+        "extension": false
+      }
+    ],
+    "tuned_on": [
+      "2020-07-01",
+      "2020-12-31"
+    ],
+    "tuned_market": "ES",
+    "market": "ES",
+    "copied_from": null
+  },
+  "FR": {
+    "gamma_hour": 0.1,
+    "log": [
+      {
+        "gamma_hour": 0.02,
+        "is": 32.67700996845471,
+        "extension": false
+      },
+      {
+        "gamma_hour": 0.05,
+        "is": 32.3205478805916,
+        "extension": false
+      },
+      {
+        "gamma_hour": 0.1,
+        "is": 32.149380986978755,
+        "extension": false
+      },
+      {
+        "gamma_hour": 0.2,
+        "is": 32.17868529994964,
+        "extension": false
+      },
+      {
+        "gamma_hour": 0.5,
+        "is": 33.40759759207334,
+        "extension": false
+      }
+    ],
+    "tuned_on": [
+      "2020-07-01",
+      "2020-12-31"
+    ],
+    "tuned_market": "DE",
+    "market": "FR",
+    "copied_from": "DE"
+  }
+}

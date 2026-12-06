@@ -1,0 +1,25 @@
+{
+  "families": {
+    "spci": {
+      "n": 14,
+      "k_remove": 2,
+      "median_is_diff_pct": -0.38325833069826065,
+      "n_sig_higher": 2,
+      "n_sig_lower": 4,
+      "median_delta_pp": 3.469652691127881
+    },
+    "cpid_sc": {
+      "n": 14,
+      "k_remove": 0,
+      "median_is_diff_pct": 1.6061523267359656,
+      "n_sig_higher": 7,
+      "n_sig_lower": 1,
+      "median_delta_pp": 9.221108089355818
+    }
+  },
+  "case": "iii",
+  "families_case_i": [],
+  "families_remove": [],
+  "complete": true,
+  "rule": "R135：(i) 某族 k ≥ 10、中位 IS 差 ≤ 0、显著更高 ≤ 2；(ii) 否则某族 k ≥ 10；(iii) 其余"
+}

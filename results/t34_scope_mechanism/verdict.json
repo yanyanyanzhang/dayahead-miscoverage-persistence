@@ -1,0 +1,36 @@
+{
+  "rule1_transmission": {
+    "spearman": {
+      "aci": 0.832967032967033,
+      "hour_only": 0.9120879120879121
+    },
+    "holds": true,
+    "wording": "calibrated persistence inherits the persistence of base-forecast errors; reaction speed sets how much is inherited"
+  },
+  "rule2_periods": {
+    "n": 14,
+    "k": 14,
+    "holds": true,
+    "abstract_phrase": "in calm and volatile years alike",
+    "limitation": null,
+    "e4": "void (R126 state B); no computation is triggered"
+  },
+  "rule3_P3": {
+    "n": 14,
+    "k": 12,
+    "holds": true,
+    "wording": "the same step size leaves more persistence in volatile periods"
+  },
+  "rule4_naming": {
+    "n": 14,
+    "k_R_ge_0_5": 13,
+    "k_R_lt_0_5": 1,
+    "R_median": 0.7368578720977422,
+    "R_range": [
+      0.4815897294066096,
+      0.821433029394251
+    ],
+    "wording": "day to day",
+    "note": "Δ_strat is a conservative lower bound; R < 0.5 is not read as absence of day-to-day persistence (R125 (c))"
+  }
+}

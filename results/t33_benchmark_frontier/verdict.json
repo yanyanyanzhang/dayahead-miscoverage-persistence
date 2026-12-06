@@ -1,0 +1,36 @@
+{
+  "rule1_k_aci": {
+    "n": 14,
+    "k_delta_eval_ge_2": 14,
+    "holds": true
+  },
+  "rule1_k_cpid": {
+    "n": 14,
+    "k_delta_eval_ge_2": 14,
+    "holds": true
+  },
+  "rule1_wording": "under every benchmark calibrator; also under reasonably tuned common calibrators",
+  "rule2_cost_U0_d4": {
+    "n_defined": 14,
+    "median_pct": 0.4576260827657441,
+    "min_pct": -1.0801351652659719,
+    "max_pct": 5.275018918085528
+  },
+  "rule2_cost_U0_d2": {
+    "n_defined": 14,
+    "median_pct": 1.5693119836911185,
+    "min_pct": -0.16675336137432772,
+    "max_pct": 9.31644893744349
+  },
+  "rule3_highlight1": {
+    "n": 14,
+    "k_cov_after_miss_le_85": 13,
+    "holds": true,
+    "variant": "tuned ACI",
+    "tft_range_pct": [
+      79.86451292772723,
+      83.13415781876591
+    ]
+  },
+  "n_combos": 14
+}

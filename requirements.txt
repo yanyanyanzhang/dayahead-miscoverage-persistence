@@ -1,0 +1,15 @@
+# Lower bounds. For exact reproduction, replace with the pinned versions of the original environment
+# (pip freeze > requirements-lock.txt in that environment).
+numpy>=1.24
+pandas>=2.0
+scipy>=1.9          # scipy.optimize.milp
+scikit-learn>=1.2
+joblib>=1.2
+statsmodels>=0.14
+pyarrow>=12         # parquet panels
+pyyaml>=6.0
+matplotlib>=3.7
+torch>=2.0          # TFT, TCN, MLP, DDNN
+entsoe-py>=0.6      # data download
+quantile-forest>=1.2  # SPCI
+pytest>=7.0

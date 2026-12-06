@@ -1,0 +1,111 @@
+{
+  "at": "2026-11-01T14:17:07",
+  "script": "posthoc.run",
+  "task": "t34_scope_mechanism",
+  "refs": "v9.35 R125",
+  "argv": [
+    "--protocol",
+    "docs/protocol_v9.35.md",
+    "--tasks",
+    "34",
+    "--markets",
+    "DE",
+    "ES",
+    "FR"
+  ],
+  "output": "data/meta/runs/posthoc/t34_scope_mechanism_20261101_141656_posthoc",
+  "protocol": {
+    "file": "docs/protocol_v9.35.md",
+    "sha256": "2c969f9c4b46f529568322688e49d378133e25f60de5e61b8b0a4d0d80691f64",
+    "last_commit": "fa9c34385ca8bde1c0e9f057157a6ed4d42d03ae 2026-11-01T13:54:30+08:00"
+  },
+  "git_head": "fa9c34385ca8bde1c0e9f057157a6ed4d42d03ae",
+  "posthoc_dirty": false,
+  "dirty_files": [],
+  "sha256": {
+    "__init__.py": "88ee150cbd666460a57f6fbce942ff85d62c73806fee89a59316f6bd75c0e624",
+    "agaci.py": "2583ece8d173687e9b12789d5e127502a0f82aa8101fe22eed8512432cb27de6",
+    "common.py": "675417aeed91782e31209e57df561ab39fad0146ba7a70ff6ec1296feac05425",
+    "lagmiss.py": "71b9695c79e0ef7727f6c5e8d1da8d4ee722450bc7ef9e9887f5a071edaa08ad",
+    "run.py": "4f97ab44511eee06096bd0f80e02b1872a196cd42a1ee6307bc2bcecb3bcbb10",
+    "sets.py": "f6332cc45833fb091323c4feda2d139734e667bd1eb12a1590a84252548652ea",
+    "t01_cache_inventory.py": "b2a61aeb0d0568b89754b1b3e2d07a72080da1d33eadbc29c2c49ead5f9f065a",
+    "t02_grid_ci.py": "9b994418322aed5ecccae3330a07a8bcf6aaa586da7af75734821a9bad2badf0",
+    "t03_conservative.py": "8b7efe3fdbf1e4bc31770104d11252fce943bfeed063b3930ccd7c5a46a919e6",
+    "t04_rule_groups.py": "5ff8e9d800f6babf45240638e56e9099bb9a269b090522ff06d3eeb1170f1f0b",
+    "t05_rescore.py": "6dcfc1f20f77720c3e74ad2fef339d2b771fba6321705b7cbc4059da33a555f2",
+    "t06_battery.py": "7bf6dee03b33eb9d499a4af32540a943646b7806b3053d86d40b979d8bd13968",
+    "t07_risk_ap.py": "ba0d280b8ad50c6c2dea15c57c27ee18c48dce8b0d364c6580a7fb7fc581e84d",
+    "t08_resummarize.py": "c71e7c58f3ecb6284f5f088e568a3f30eb7198b8f9366619510f357799818955",
+    "t10_sim_k5.py": "1cdfdf9c0cb5e174bd5f7c113651d419f4089b9cf416b5114afcd9314ab26be5",
+    "t11_block14.py": "360b8fdddacb6d0c62daef571e8f176af988b84fd8528d65c8fcbf8efdce0985",
+    "t12_mvp.py": "e8c82c3bdbd7029a998e0c07c70ecda49a71d2f2d0aae223c78efb6de17cbe2c",
+    "t13_descriptive.py": "f00b55d885ea9ed5f74db9e2871e179cfa6fe187ab382a3a1ddf7131f0cc8d6a",
+    "t14_trajectory.py": "e827a9d531642cdb7938946d1d9a0c5e81d45df8bd962d958ee5639450d1be35",
+    "t15_accuracy.py": "7f99ced98d66b50002fe925cb941223cf74c84f4c79fa80f1c66003d7b6ae8a2",
+    "t16_holm.py": "76e7b3b3ab232b888473eb494f83023fe2655319be17c0e5f4991be730851742",
+    "t17_battery_test.py": "b5a06a19c0f2af68a8169f86350ddc2c40e8b1c64451a1121204e4890387610d",
+    "t18_figures.py": "90d2ebcf6087d9cda0082e35a337ae33c8cc819f890d3400248d24ba16b567ca",
+    "t19_ddnn_diag.py": "7db34c08100bb2dcef9e9a6c4b5ca2464aaa586736d51c02dd9d6f7c23ec544b",
+    "t20_hour_only.py": "12d920053aaaf85945c4458d6bbf1af4af09ca88823f8e3924f6380760fb0e88",
+    "t21_hour_tuned.py": "f6357b6a8eceec74c7311b087b5f51e1c4cef136f5cfc15c4d1ccf46ccf024a3",
+    "t22_ddnn_pipeline.py": "30cf7d0ca0e05de74a3207562a517e0f95ce1a5cd564c0b575111f7d88f82bad",
+    "t23_temporal_effect.py": "6532bb4ac816de1658c19a1d22d7423e8ee54ea1199a5969524859d3847dcb18",
+    "t24_descriptive_checks.py": "38f50b55d6d624c84a281ee2b4567d3f116e5bc6894b503e48dbec89d4664d5c",
+    "t25_v11_figures.py": "76ab0b64b1bdd740bdfd94e59f5b538b013adae5952bcb965768501d2354b564",
+    "t26_ddnn_init.py": "402dad713eac18e4141bdf4ae405818c02750a1fdc29276609eb4e24b631c6f9",
+    "t27_v11_figs46.py": "61bd6306bccaf406f7f31c9f0b064b9ae8a4c8928b551f1ce071e9b1e2ad1951",
+    "t28_decomposition_checks.py": "fa86706daf8bd3fe51279c3f30a1785d9b4a2b4f2dafe497b4066b1c3ccd178e",
+    "t29_v12_checks.py": "edd7638450824b03151d13ec5ef384cbd44b9fe1aa533fabbce3df508cdc4a65",
+    "t30_conservative_structures.py": "9ddc5c6a27acd87c4ac4c76eb7a79b8105c97e17c2e5ab179fe737c411f8f622",
+    "t31_battery_structures.py": "014c8273685f4a4d92048274c4ea1f52b0755984da1c29e83f6c6041e30cd47b",
+    "t32_pareto_frontier.py": "bfd92dfb14e81adde91e3452ae9ad2c445439bc59951bf8be265038db400231d",
+    "t33_benchmark_frontier.py": "6783ae1d135ac337af7240d2be1707c159ff4fded198827b51c2a7e176d9e5f4",
+    "t33_crossfit_bootstrap.py": "b7434ac243aea888f8b015511af460e929094b30bae620d275cbaadf2d1a9d94",
+    "t34_scope_mechanism.py": "83f9569d3ba8584ba2a259251dc14febf1f6ec7a5759a7c07e1984dfd723ea95",
+    "t36_forward_selection.py": "f8964916b1eedc1082b9daa6eec800d45a6a580bb19e8f8015e3e6903abec274",
+    "t37_multiday_risk.py": "5f382395da7eb71f4410f62909794b4b51514e6c44afc04f71191713c62f4ac9"
+  },
+  "note": "测试期打开后的事后修正 / 补充分析（v9.19）；原运行目录未改动",
+  "extra": {
+    "status": "ok",
+    "result": {
+      "verdict": {
+        "rule1_transmission": {
+          "spearman": {
+            "aci": 0.832967032967033,
+            "hour_only": 0.9120879120879121
+          },
+          "holds": true,
+          "wording": "calibrated persistence inherits the persistence of base-forecast errors; reaction speed sets how much is inherited"
+        },
+        "rule2_periods": {
+          "n": 14,
+          "k": 14,
+          "holds": true,
+          "abstract_phrase": "in calm and volatile years alike",
+          "limitation": null,
+          "e4": "void (R126 state B); no computation is triggered"
+        },
+        "rule3_P3": {
+          "n": 14,
+          "k": 12,
+          "holds": true,
+          "wording": "the same step size leaves more persistence in volatile periods"
+        },
+        "rule4_naming": {
+          "n": 14,
+          "k_R_ge_0_5": 13,
+          "k_R_lt_0_5": 1,
+          "R_median": 0.7368578720977422,
+          "R_range": [
+            0.4815897294066096,
+            0.821433029394251
+          ],
+          "wording": "day to day",
+          "note": "Δ_strat is a conservative lower bound; R < 0.5 is not read as absence of day-to-day persistence (R125 (c))"
+        }
+      }
+    }
+  }
+}

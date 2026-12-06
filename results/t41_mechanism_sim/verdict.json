@@ -1,0 +1,10 @@
+{
+  "E1": true,
+  "E2": {
+    "0.0": true,
+    "0.02": true
+  },
+  "E3": true,
+  "consistent_with_section_2_3": true,
+  "wording": "加一句并引用附录图"
+}

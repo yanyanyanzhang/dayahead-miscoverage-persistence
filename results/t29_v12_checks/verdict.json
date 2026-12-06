@@ -1,0 +1,71 @@
+{
+  "a_nested": {
+    "n": 14,
+    "n_nested_lower": 8,
+    "n_nested_higher": 0,
+    "wording": "adding state terms to shared feedback further lowers persistence",
+    "n_nested_gd5_le_1pp": 14,
+    "complementary_claim_allowed": true
+  },
+  "b_agaci": {
+    "n": 14,
+    "n_agaci_below_aci": 14,
+    "n_agaci_not_above_shared": 7,
+    "n_agaci_above_shared": 7,
+    "wording": "mixed: report by market and base forecaster",
+    "count_agaci_among_external_comparators": true
+  },
+  "c_bridge": {
+    "eligible": [
+      "DE/lear_qra",
+      "DE/ddnn_jsu",
+      "DE/tft_full",
+      "DE/tft_sg",
+      "DE/tcn_full",
+      "DE/mlp_full",
+      "ES/lear_qra",
+      "ES/ddnn_jsu",
+      "FR/lear_qra"
+    ],
+    "shared_closes_hv_gap": [
+      "DE/lear_qra",
+      "DE/tft_full",
+      "DE/tft_sg",
+      "DE/tcn_full",
+      "DE/mlp_full",
+      "ES/lear_qra",
+      "ES/ddnn_jsu",
+      "FR/lear_qra"
+    ],
+    "general_claim_allowed": true,
+    "wording": "pooled feedback also narrows the high-volatility shortfall"
+  },
+  "d_tuning": {
+    "by_market": [
+      {
+        "market": "DE",
+        "argmin_dev_lear": 0.1,
+        "argmin_test_tft": 0.2,
+        "test_faster": true,
+        "dev_is_range_005_02_pct": 0.5324111642527996
+      },
+      {
+        "market": "ES",
+        "argmin_dev_lear": 0.05,
+        "argmin_test_tft": 0.1,
+        "test_faster": true,
+        "dev_is_range_005_02_pct": 0.9005371382799554
+      },
+      {
+        "market": "FR",
+        "argmin_dev_lear": 0.05,
+        "argmin_test_tft": 0.2,
+        "test_faster": true,
+        "dev_is_range_005_02_pct": 2.238673454822915
+      }
+    ],
+    "n_markets_test_argmin_faster": 3,
+    "add_period_sentence": true,
+    "flat_claim_allowed": false
+  }
+}

@@ -1,0 +1,1217 @@
+{
+  "market": "ES",
+  "kind": "TFT",
+  "info_set": "snapshot",
+  "chosen": {
+    "lookback": 336,
+    "d": 128,
+    "heads": 4,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "lam": 0.2,
+    "price_transform": false
+  },
+  "criterion": "mean pinball over 7 quantiles, original scale, 2020H1, mean of 3 seeds",
+  "fit": [
+    "2015-04-01",
+    "2019-09-30"
+  ],
+  "val": [
+    "2019-10-01",
+    "2019-12-31"
+  ],
+  "eval": [
+    "2020-01-01",
+    "2020-06-30"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "seeds_stage2": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stages": {
+    "stage1": [
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.6947385000773786,
+        "pinball_sd": 0.038078376728171444,
+        "cov90": 0.870925883520342,
+        "best_epoch": 20.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 128,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.7179608912692368,
+        "pinball_sd": 0.04207668625629889,
+        "cov90": 0.8665750706052974,
+        "best_epoch": 20.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 128,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.7233231060802193,
+        "pinball_sd": 0.017728721262045777,
+        "cov90": 0.909014579039768,
+        "best_epoch": 15.666666666666666
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.7431717096777167,
+        "pinball_sd": 0.030179017731352148,
+        "cov90": 0.897641401419739,
+        "best_epoch": 19.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 128,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.7443616703440791,
+        "pinball_sd": 0.011429698837736943,
+        "cov90": 0.9008472635676666,
+        "best_epoch": 15.666666666666666
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 128,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.7479331616480493,
+        "pinball_sd": 0.03364546439783349,
+        "cov90": 0.8952751698343638,
+        "best_epoch": 20.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 64,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.756946994425256,
+        "pinball_sd": 0.02960370825625536,
+        "cov90": 0.8992443324937027,
+        "best_epoch": 22.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.757450412496448,
+        "pinball_sd": 0.04069142298981017,
+        "cov90": 0.9057323868406991,
+        "best_epoch": 13.666666666666666
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 64,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.7628534337795495,
+        "pinball_sd": 0.04242992739830679,
+        "cov90": 0.8948935195786581,
+        "best_epoch": 18.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.7642366157174365,
+        "pinball_sd": 0.04118926810460222,
+        "cov90": 0.8822227310892298,
+        "best_epoch": 27.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.7655473159247693,
+        "pinball_sd": 0.03191607071393911,
+        "cov90": 0.9014579039767957,
+        "best_epoch": 14.333333333333334
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.7697663518978048,
+        "pinball_sd": 0.03868484983091936,
+        "cov90": 0.8978703915731624,
+        "best_epoch": 14.666666666666666
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.772329261158648,
+        "pinball_sd": 0.0534444393571304,
+        "cov90": 0.8854285932371574,
+        "best_epoch": 20.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.7735808066688042,
+        "pinball_sd": 0.052677325659265535,
+        "cov90": 0.8935195786581177,
+        "best_epoch": 20.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 128,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.7745395516564271,
+        "pinball_sd": 0.05004010219312567,
+        "cov90": 0.89771773147088,
+        "best_epoch": 20.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 128,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.775052459090082,
+        "pinball_sd": 0.045071591073159105,
+        "cov90": 0.8918403175330128,
+        "best_epoch": 20.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 64,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.7778098365105341,
+        "pinball_sd": 0.04257207888742498,
+        "cov90": 0.9149683230287765,
+        "best_epoch": 17.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 32,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.7807877790608445,
+        "pinball_sd": 0.03375060606152846,
+        "cov90": 0.8700099229066484,
+        "best_epoch": 31.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 64,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.7811497021983437,
+        "pinball_sd": 0.028224990572816168,
+        "cov90": 0.8855049232882987,
+        "best_epoch": 21.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 128,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.7861249821222054,
+        "pinball_sd": 0.0725300538005309,
+        "cov90": 0.885733913441722,
+        "best_epoch": 13.333333333333334
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 64,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.7862920189371653,
+        "pinball_sd": 0.06107062710042397,
+        "cov90": 0.8997786428516906,
+        "best_epoch": 16.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 32,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.7863172029319377,
+        "pinball_sd": 0.04754184330793748,
+        "cov90": 0.9166475841538814,
+        "best_epoch": 22.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 128,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.7895581073320249,
+        "pinball_sd": 0.015892448637552455,
+        "cov90": 0.8814594305778184,
+        "best_epoch": 22.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 32,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.7908200395731804,
+        "pinball_sd": 0.009959342054529348,
+        "cov90": 0.9161896038470346,
+        "best_epoch": 22.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 32,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.7928045464858869,
+        "pinball_sd": 0.009714013271806984,
+        "cov90": 0.9126784214945424,
+        "best_epoch": 22.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 64,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.7931925097874984,
+        "pinball_sd": 0.006367749928006919,
+        "cov90": 0.9061903671475461,
+        "best_epoch": 16.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 32,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.7938158653932192,
+        "pinball_sd": 0.039164254860099196,
+        "cov90": 0.8833676818563468,
+        "best_epoch": 30.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 128,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.7944309436470965,
+        "pinball_sd": 0.05733738642010089,
+        "cov90": 0.9008472635676666,
+        "best_epoch": 10.666666666666666
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 128,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.7944788805865787,
+        "pinball_sd": 0.0822452664160585,
+        "cov90": 0.8702389130600717,
+        "best_epoch": 21.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 64,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.7993762560224481,
+        "pinball_sd": 0.020655753804702567,
+        "cov90": 0.8905427066636135,
+        "best_epoch": 18.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 64,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.7996062271914633,
+        "pinball_sd": 0.05155105961528466,
+        "cov90": 0.8834440119074879,
+        "best_epoch": 18.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 64,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.8037432797525601,
+        "pinball_sd": 0.08371052711912727,
+        "cov90": 0.912983741699107,
+        "best_epoch": 12.333333333333334
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.8046961176767885,
+        "pinball_sd": 0.04282361463538088,
+        "cov90": 0.8607739867185712,
+        "best_epoch": 24.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.810146025215448,
+        "pinball_sd": 0.045627542897609834,
+        "cov90": 0.8691702923440959,
+        "best_epoch": 22.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 32,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.8115189859907518,
+        "pinball_sd": 0.030955870420454654,
+        "cov90": 0.9230593084497367,
+        "best_epoch": 19.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 64,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.816805481809571,
+        "pinball_sd": 0.0459683631076032,
+        "cov90": 0.9052744065338524,
+        "best_epoch": 24.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 64,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.8187827566017097,
+        "pinball_sd": 0.045380289584674036,
+        "cov90": 0.9046637661247233,
+        "best_epoch": 24.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 64,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.8193143454402412,
+        "pinball_sd": 0.05583772454077782,
+        "cov90": 0.8826807113960765,
+        "best_epoch": 20.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 64,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.8222232670554973,
+        "pinball_sd": 0.0405107872056955,
+        "cov90": 0.9020685443859248,
+        "best_epoch": 31.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 32,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.8245006968305088,
+        "pinball_sd": 0.011648473847220875,
+        "cov90": 0.9073353179146629,
+        "best_epoch": 21.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 64,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.8247765941115902,
+        "pinball_sd": 0.029759006126192984,
+        "cov90": 0.9065720174032516,
+        "best_epoch": 24.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 32,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.8274864918935708,
+        "pinball_sd": 0.09036343632681401,
+        "cov90": 0.8836730020609114,
+        "best_epoch": 24.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 32,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.8311440519708914,
+        "pinball_sd": 0.08407039943296572,
+        "cov90": 0.8842073124188993,
+        "best_epoch": 24.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 32,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.83197881375756,
+        "pinball_sd": 0.024289138509090896,
+        "cov90": 0.8922982978398596,
+        "best_epoch": 20.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 64,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.8325162555353653,
+        "pinball_sd": 0.046072520454656714,
+        "cov90": 0.8990153423402795,
+        "best_epoch": 28.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 32,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.8345265880353426,
+        "pinball_sd": 0.016058355863657697,
+        "cov90": 0.903900465613312,
+        "best_epoch": 21.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 32,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.8349141171465825,
+        "pinball_sd": 0.008415551025340204,
+        "cov90": 0.9016868941302191,
+        "best_epoch": 19.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 64,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.8360779943990767,
+        "pinball_sd": 0.10419345927906142,
+        "cov90": 0.8844363025723228,
+        "best_epoch": 14.666666666666666
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 64,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.8361851455269275,
+        "pinball_sd": 0.036774827580594034,
+        "cov90": 0.9034424853064652,
+        "best_epoch": 24.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 64,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.837363432489214,
+        "pinball_sd": 0.022996479125360892,
+        "cov90": 0.884588962674605,
+        "best_epoch": 29.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 64,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.838749862939145,
+        "pinball_sd": 0.04805956583068249,
+        "cov90": 0.865888100145027,
+        "best_epoch": 23.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 64,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.8399792940672083,
+        "pinball_sd": 0.031571027357001485,
+        "cov90": 0.8988626822379971,
+        "best_epoch": 28.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.8406995226129911,
+        "pinball_sd": 0.05297281985174637,
+        "cov90": 0.85398061216701,
+        "best_epoch": 22.666666666666668
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.8409843276788163,
+        "pinball_sd": 0.10550262008578866,
+        "cov90": 0.8431417449049691,
+        "best_epoch": 17.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 64,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.8415633994079142,
+        "pinball_sd": 0.04933418621882505,
+        "cov90": 0.9109991603694375,
+        "best_epoch": 23.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 64,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.8474269964150771,
+        "pinball_sd": 0.007525983025535903,
+        "cov90": 0.8906953667658958,
+        "best_epoch": 30.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 64,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.8623523415095709,
+        "pinball_sd": 0.0414532302595255,
+        "cov90": 0.9077169681703686,
+        "best_epoch": 23.333333333333332
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 128,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.8631366672652531,
+        "pinball_sd": 0.016884789279959327,
+        "cov90": 0.8564231738035265,
+        "best_epoch": 21.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 128,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.8744456297560044,
+        "pinball_sd": 0.11481684612167133,
+        "cov90": 0.8495534692008243,
+        "best_epoch": 13.666666666666666
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 64,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.8863190161913804,
+        "pinball_sd": 0.029939599325042403,
+        "cov90": 0.8607739867185712,
+        "best_epoch": 35.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 32,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.907881442620302,
+        "pinball_sd": 0.053518915766103146,
+        "cov90": 0.9179451950232806,
+        "best_epoch": 36.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 32,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.9128374397383833,
+        "pinball_sd": 0.049169961722257585,
+        "cov90": 0.9142050225173651,
+        "best_epoch": 36.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 32,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.9197075308567103,
+        "pinball_sd": 0.008562659747594332,
+        "cov90": 0.9006946034653843,
+        "best_epoch": 37.666666666666664
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 32,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.922055218572743,
+        "pinball_sd": 0.025300613558806622,
+        "cov90": 0.9203114266086558,
+        "best_epoch": 34.666666666666664
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 336,
+          "d": 32,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.9226601928883799,
+        "pinball_sd": 0.04975620156171098,
+        "cov90": 0.9177162048698572,
+        "best_epoch": 36.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 32,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.9377094732538463,
+        "pinball_sd": 0.037616163143125055,
+        "cov90": 0.8780245782764675,
+        "best_epoch": 43.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 32,
+          "heads": 2,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.9554225153804491,
+        "pinball_sd": 0.014072487469833224,
+        "cov90": 0.9059613769941226,
+        "best_epoch": 34.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 32,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.9668675713017332,
+        "pinball_sd": 0.019299990869322627,
+        "cov90": 0.9058087168918404,
+        "best_epoch": 34.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 168,
+          "d": 32,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.9713989260649228,
+        "pinball_sd": 0.02375817715364608,
+        "cov90": 0.9032134951530417,
+        "best_epoch": 34.0
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 32,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.9729188404618831,
+        "pinball_sd": 0.023491907975784702,
+        "cov90": 0.8819174108846654,
+        "best_epoch": 38.333333333333336
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 32,
+          "heads": 4,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.9910459916506044,
+        "pinball_sd": 0.020727151248688094,
+        "cov90": 0.8912296771238837,
+        "best_epoch": 33.666666666666664
+      },
+      {
+        "cfg": {
+          "lam": 0.1,
+          "price_transform": true,
+          "lookback": 72,
+          "d": 32,
+          "heads": 2,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 1.0279232173994046,
+        "pinball_sd": 0.039240721707015626,
+        "cov90": 0.8794748492481491,
+        "best_epoch": 40.0
+      }
+    ],
+    "stage2": [
+      {
+        "cfg": {
+          "lookback": 336,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001,
+          "lam": 0.2,
+          "price_transform": false
+        },
+        "pinball": 0.6903400734026478,
+        "pinball_sd": 0.039429176793125846,
+        "cov90": 0.8732310510648041,
+        "best_epoch": 17.0
+      },
+      {
+        "cfg": {
+          "lookback": 336,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001,
+          "lam": 0.1,
+          "price_transform": false
+        },
+        "pinball": 0.6930823011310242,
+        "pinball_sd": 0.05639059351353217,
+        "cov90": 0.8730020609113808,
+        "best_epoch": 14.6
+      },
+      {
+        "cfg": {
+          "lookback": 336,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001,
+          "lam": 0.05,
+          "price_transform": false
+        },
+        "pinball": 0.7168013721453789,
+        "pinball_sd": 0.08115761246653902,
+        "cov90": 0.8277536065949164,
+        "best_epoch": 19.0
+      },
+      {
+        "cfg": {
+          "lookback": 336,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001,
+          "lam": 0.05,
+          "price_transform": true
+        },
+        "pinball": 0.7341089279120772,
+        "pinball_sd": 0.041366825023768976,
+        "cov90": 0.8847721547973437,
+        "best_epoch": 16.4
+      },
+      {
+        "cfg": {
+          "lookback": 336,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001,
+          "lam": 0.1,
+          "price_transform": true
+        },
+        "pinball": 0.7696891139448968,
+        "pinball_sd": 0.07718364154422812,
+        "cov90": 0.8965880467139913,
+        "best_epoch": 15.0
+      },
+      {
+        "cfg": {
+          "lookback": 336,
+          "d": 128,
+          "heads": 4,
+          "dropout": 0.2,
+          "lr": 0.001,
+          "lam": 0.2,
+          "price_transform": true
+        },
+        "pinball": 0.8608012105094172,
+        "pinball_sd": 0.2107998488275836,
+        "cov90": 0.8904969086329289,
+        "best_epoch": 16.6
+      }
+    ]
+  },
+  "frozen_at": "2026-09-24T17:06:01",
+  "note": "v9.4 R31：网络开发期选参结果；写出后不改写"
+}

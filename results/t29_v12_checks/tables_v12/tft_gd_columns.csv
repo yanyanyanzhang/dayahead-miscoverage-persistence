@@ -1,0 +1,55 @@
+﻿market,method,gd5_max_pp,gd_all_max_pp,all_slots_dev_pp,overall_is_max
+DE,ACI,2.16,2.16,0.03,False
+DE,Hour-only,2.06,2.06,0.04,False
+DE,Shared intercept,0.73,0.73,-0.02,False
+DE,MG-OQT (GD only),0.13,0.13,0.03,False
+DE,Nested (hour + shared + GD),0.16,0.16,-0.02,False
+DE,AgACI,1.53,1.53,1.11,False
+DE,Raw quantiles,6.29,6.29,-3.77,False
+DE,Rolling CQR,2.79,2.79,-0.12,False
+DE,Mondrian (residual load),1.98,1.98,0.46,False
+DE,Mondrian (volatility),1.33,1.33,-0.16,False
+DE,Mondrian (ramp),2.25,2.25,0.25,False
+DE,Mondrian (net import),2.27,2.27,0.21,False
+DE,MVP,1.98,1.98,0.48,False
+DE,Shrinkage,1.97,1.97,0.65,False
+DE,MG-OQT,0.09,0.09,0.01,False
+DE,MG-OQT (rule groups),0.07,0.07,-0.04,False
+DE,cpid (default),3.60,3.60,-1.29,False
+DE,cpid (tuned),2.37,2.37,1.07,False
+ES,ACI,1.52,1.52,0.44,False
+ES,Hour-only,2.16,2.16,0.69,False
+ES,Shared intercept,1.37,1.37,-0.01,False
+ES,MG-OQT (GD only),0.30,0.58,0.58,True
+ES,Nested (hour + shared + GD),0.18,0.18,-0.01,False
+ES,AgACI,2.16,2.16,1.05,False
+ES,Raw quantiles,2.73,2.73,-2.20,False
+ES,Rolling CQR,1.56,1.56,0.49,False
+ES,Mondrian (residual load),2.15,2.15,0.67,False
+ES,Mondrian (volatility),1.77,1.77,0.83,False
+ES,Mondrian (ramp),1.81,1.81,0.72,False
+ES,Mondrian (net import),1.95,1.95,0.87,False
+ES,MVP,2.41,2.41,1.38,False
+ES,Shrinkage,3.37,3.37,1.96,False
+ES,MG-OQT,0.24,0.60,0.60,True
+ES,MG-OQT (rule groups),0.21,0.36,0.36,True
+ES,cpid (default),1.68,1.68,-0.92,False
+ES,cpid (tuned),2.48,2.48,1.11,False
+FR,ACI,2.10,2.10,0.29,False
+FR,Hour-only,1.79,1.79,0.03,False
+FR,Shared intercept,1.20,1.20,0.05,False
+FR,MG-OQT (GD only),0.61,0.61,-0.05,False
+FR,Nested (hour + shared + GD),0.49,0.49,0.00,False
+FR,AgACI,2.67,2.67,1.21,False
+FR,Raw quantiles,4.97,4.97,-4.47,False
+FR,Rolling CQR,1.78,1.78,-0.30,False
+FR,Mondrian (residual load),0.94,0.94,-0.09,False
+FR,Mondrian (volatility),1.75,1.75,-0.19,False
+FR,Mondrian (ramp),2.24,2.24,-0.01,False
+FR,Mondrian (net import),2.19,2.19,-0.12,False
+FR,MVP,2.71,2.71,0.60,False
+FR,Shrinkage,2.68,2.68,0.45,False
+FR,MG-OQT,0.52,0.52,-0.07,False
+FR,MG-OQT (rule groups),0.48,0.48,-0.10,False
+FR,cpid (default),2.12,2.12,-1.39,False
+FR,cpid (tuned),2.59,2.59,0.57,False

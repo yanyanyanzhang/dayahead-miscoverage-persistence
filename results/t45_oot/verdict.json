@@ -1,0 +1,26 @@
+{
+  "rule": "v9.37 R156 (e)、补记 6 R165、补记 9",
+  "n_cases": 8,
+  "ris_delta_median": 5.900212426417806,
+  "lag1_delta_median": 0.6528568349735537,
+  "lag1_abs_delta_median": 1.0840744446532136,
+  "lag1_is_diff": {
+    "median": -0.8462764194711647,
+    "lo": -1.252664558847503,
+    "hi": -0.20538471856380655,
+    "n_below_zero": 7,
+    "n": 8
+  },
+  "rb3_is_cost": {
+    "median": 1.2816952069706566,
+    "lo": 0.37046708351797547,
+    "hi": 1.9796237813255373,
+    "n_below_zero": 0,
+    "n": 8
+  },
+  "c_ris": true,
+  "c_lag_delta": true,
+  "c_lag_is": true,
+  "holds": true,
+  "abs_reading_agrees": true
+}

@@ -1,0 +1,15 @@
+﻿market,base,High volatility,High residual load,Low residual load,High ramp,High net import,All slots,MG-OQT config,"MG-OQT largest, five groups","MG-OQT largest, incl. all slots"
+DE,DDNN,-1.96,-1.17,-0.59,-0.11,0.64,0.56,MG-OQT (GD only),0.41,0.41
+DE,LEAR-QRA,-2.66,-0.83,-3.95,0.21,2.20,0.42,MG-OQT (GD only),0.38,0.38
+DE,MLP,-1.69,-2.37,0.46,-0.74,-0.38,0.07,MG-OQT (GD only),0.17,0.17
+DE,TCN,-2.50,0.09,1.19,-0.15,1.02,0.16,MG-OQT (GD only),0.17,0.17
+DE,TFT,-2.16,-0.94,0.84,-0.30,0.34,0.03,MG-OQT,0.09,0.09
+DE,"TFT, gradient-path ablation",-1.87,-0.79,0.66,-0.35,0.37,0.07,MG-OQT (GD only),0.21,0.21
+ES,DDNN,-2.24,-0.07,1.49,1.67,1.06,1.35,MG-OQT (GD only),0.32,0.32
+ES,LEAR-QRA,-2.76,-0.59,-0.81,0.73,0.50,0.97,MG-OQT (GD only),0.47,0.47
+ES,MLP,0.40,-1.48,0.49,-0.64,-0.74,0.22,MG-OQT (GD only),0.30,0.81
+ES,TCN,1.20,-2.23,0.45,-0.25,0.03,0.04,MG-OQT (GD only),0.14,0.14
+ES,TFT,0.91,-0.38,1.52,0.04,0.09,0.44,MG-OQT,0.24,0.60
+ES,"TFT, gradient-path ablation",-0.03,0.12,0.17,-0.09,0.14,0.21,MG-OQT (GD only),0.29,0.50
+FR,LEAR-QRA,-3.04,3.96,-1.65,0.45,-0.46,0.41,MG-OQT (GD only),0.52,0.52
+FR,TFT,-0.09,-0.67,2.10,-0.31,-0.38,0.29,MG-OQT,0.52,0.52

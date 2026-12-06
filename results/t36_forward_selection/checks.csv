@@ -1,0 +1,43 @@
+﻿info_set,market,base,check,max_diff,status
+snapshot,DE,lear_qra,常数选择 = 任务 33 配置行,2.161197572376436e-16,一致
+snapshot,DE,ddnn_jsu,常数选择 = 任务 33 配置行,0.0,一致
+snapshot,DE,tft_full,常数选择 = 任务 33 配置行,1.7763568394002505e-15,一致
+snapshot,DE,tft_sg,常数选择 = 任务 33 配置行,1.3103861781248135e-16,一致
+snapshot,DE,tcn_full,常数选择 = 任务 33 配置行,0.0,一致
+snapshot,DE,mlp_full,常数选择 = 任务 33 配置行,1.7763568394002505e-15,一致
+snapshot,ES,lear_qra,常数选择 = 任务 33 配置行,0.0,一致
+snapshot,ES,ddnn_jsu,常数选择 = 任务 33 配置行,0.0,一致
+snapshot,ES,tft_full,常数选择 = 任务 33 配置行,0.0,一致
+snapshot,ES,tft_sg,常数选择 = 任务 33 配置行,0.0,一致
+snapshot,ES,tcn_full,常数选择 = 任务 33 配置行,1.7763568394002505e-15,一致
+snapshot,ES,mlp_full,常数选择 = 任务 33 配置行,1.7763568394002505e-15,一致
+snapshot,FR,lear_qra,常数选择 = 任务 33 配置行,0.0,一致
+snapshot,FR,tft_full,常数选择 = 任务 33 配置行,0.0,一致
+conservative,DE,tft_full,任务 30：aci_asym,1.8247751268116293e-16,一致
+conservative,DE,tft_full,任务 30：agaci,1.843843899814431e-16,一致
+conservative,DE,tft_full,任务 30：oqt_hour_tuned,0.0,一致
+conservative,DE,tft_full,任务 30：oqt_shared,1.8519523175929634e-16,一致
+conservative,DE,tft_full,任务 30：main[G_D],0.0,一致
+conservative,DE,tft_full,任务 30：oqt_nested,0.0,一致
+conservative,DE,tft_full,常数选择 = 任务 33 配置行,0.0,一致
+conservative,DE,lear_qra,任务 30：aci_asym,0.0,一致
+conservative,DE,lear_qra,任务 30：agaci,1.6523522361254017e-16,一致
+conservative,DE,lear_qra,任务 30：oqt_hour_tuned,1.684602556908057e-16,一致
+conservative,DE,lear_qra,任务 30：oqt_shared,8.881784197001252e-16,一致
+conservative,DE,lear_qra,任务 30：main[G_D],0.0,一致
+conservative,DE,lear_qra,任务 30：oqt_nested,1.6789888416956815e-16,一致
+conservative,DE,lear_qra,常数选择 = 任务 33 配置行,0.0,一致
+conservative,ES,tft_full,任务 30：aci_asym,1.3883908455308266e-16,一致
+conservative,ES,tft_full,任务 30：agaci,0.0,一致
+conservative,ES,tft_full,任务 30：oqt_hour_tuned,0.0,一致
+conservative,ES,tft_full,任务 30：oqt_shared,0.0,一致
+conservative,ES,tft_full,任务 30：main[G_D],4.440892098500626e-16,一致
+conservative,ES,tft_full,任务 30：oqt_nested,2.411484118222497e-16,一致
+conservative,ES,tft_full,常数选择 = 任务 33 配置行,0.0,一致
+conservative,ES,lear_qra,任务 30：aci_asym,1.1917710528288434e-16,一致
+conservative,ES,lear_qra,任务 30：agaci,1.1964893223868522e-16,一致
+conservative,ES,lear_qra,任务 30：oqt_hour_tuned,2.4280115646823404e-16,一致
+conservative,ES,lear_qra,任务 30：oqt_shared,3.6329544577305187e-16,一致
+conservative,ES,lear_qra,任务 30：main[G_D],0.0,一致
+conservative,ES,lear_qra,任务 30：oqt_nested,1.165307212927745e-16,一致
+conservative,ES,lear_qra,常数选择 = 任务 33 配置行,0.0,一致

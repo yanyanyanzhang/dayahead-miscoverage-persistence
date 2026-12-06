@@ -1,0 +1,28 @@
+{
+  "N_families_U0": 8,
+  "x_median_delta_at_is_opt_crossfit_U0_pp": 6.384301207671938,
+  "x_range_pp": [
+    2.748424703613389,
+    23.79884757015279
+  ],
+  "cost_U0_crossfit": {
+    "d4": {
+      "n_defined": 14,
+      "median_pct": 0.4576260827657441,
+      "min_pct": -1.0801351652659719,
+      "max_pct": 5.275018918085528
+    },
+    "d2": {
+      "n_defined": 14,
+      "median_pct": 1.5693119836911185,
+      "min_pct": -0.16675336137432772,
+      "max_pct": 9.31644893744349
+    }
+  },
+  "highlight1_variant": "tuned ACI",
+  "highlight1_tft_cov_after_miss_pct": [
+    79.86451292772723,
+    83.13415781876591
+  ],
+  "rule1_wording": "under every benchmark calibrator; also under reasonably tuned common calibrators"
+}

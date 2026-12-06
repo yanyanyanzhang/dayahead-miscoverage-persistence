@@ -1,0 +1,65 @@
+{
+  "rule1_branch": {
+    "n": 14,
+    "n_breach": 2,
+    "k_within": 12,
+    "median_cost_pct": 0.21891794249703223,
+    "branch": "A",
+    "R_B4": {
+      "n_breach": 4,
+      "median_cost_pct": 0.18422875808350447
+    }
+  },
+  "rule2_past_data": {
+    "R_IS": {
+      "n": 14,
+      "k_delta_ge_2": 14
+    },
+    "R_COV": {
+      "n": 14,
+      "k_delta_ge_2": 0
+    },
+    "holds": false,
+    "wording": "report rule by rule"
+  },
+  "rule3_conservative": {
+    "n": 4,
+    "n_breach": 0,
+    "median_cost_pct": 2.987711883466848,
+    "holds": false
+  },
+  "rule4_P1": {
+    "n": 14,
+    "k": 8,
+    "holds": false
+  },
+  "D2_descriptive": {
+    "n_eligible": 12,
+    "n_superlinear": 10
+  },
+  "c_cf_from_t33": 0.4576260827657441,
+  "R127a": {
+    "L1": {
+      "n": 14,
+      "k_abs_delta_le_2": 13,
+      "holds": true
+    },
+    "L2": {
+      "k_low": 9,
+      "k_high": 0,
+      "variant": "L+",
+      "median_is_diff_pct": -0.6070505744434185,
+      "reported_in": "abstract"
+    },
+    "L3": {
+      "n_breach": 1,
+      "k_within": 13,
+      "holds": true,
+      "used": false
+    },
+    "L4": {
+      "median_jitter_ratio": 1.100936135920978,
+      "flag_widening_after_miss": false
+    }
+  }
+}

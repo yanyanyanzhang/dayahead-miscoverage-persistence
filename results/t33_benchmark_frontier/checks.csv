@@ -1,0 +1,80 @@
+﻿market,base,check,max_diff,status,n
+DE,lear_qra,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+DE,lear_qra,任务 32：OQT 四族全部配置,8.881784197001252e-16,一致,133.0
+DE,lear_qra,任务 29：aci,2.161197572376436e-16,一致,
+DE,lear_qra,任务 29：agaci,0.0,一致,
+DE,lear_qra,lu.npz,,无 lu.npz，未核对（没有带 lu.npz 的运行目录：先运行 bench_deep.py --market DE --base lear_qra --period test --save-lu）,
+DE,ddnn_jsu,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+DE,ddnn_jsu,任务 32：OQT 四族全部配置,1.7763568394002505e-15,一致,133.0
+DE,ddnn_jsu,任务 29：aci,1.3551231935780484e-16,一致,
+DE,ddnn_jsu,任务 29：agaci,0.0,一致,
+DE,ddnn_jsu,lu.npz,,无 lu.npz，未核对（没有带 lu.npz 的运行目录：先运行 bench_deep.py --market DE --base ddnn_jsu --period test --save-lu）,
+DE,tft_full,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+DE,tft_full,任务 32：OQT 四族全部配置,1.7763568394002505e-15,一致,133.0
+DE,tft_full,任务 29：aci,1.7763568394002505e-15,一致,
+DE,tft_full,任务 29：agaci,2.672125397676624e-16,一致,
+DE,tft_full,lu.npz：rolling_cqr_asym,0.0,一致,
+DE,tft_full,lu.npz：aci_asym,0.0,一致,
+DE,tft_full,lu.npz：brusaferri,0.0,一致,
+DE,tft_full,lu.npz：cpid_tuned,0.0,一致,
+DE,tft_sg,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+DE,tft_sg,任务 32：OQT 四族全部配置,1.7763568394002505e-15,一致,133.0
+DE,tft_sg,任务 29：aci,1.3103861781248135e-16,一致,
+DE,tft_sg,任务 29：agaci,2.721522893180828e-16,一致,
+DE,tft_sg,lu.npz,,无 lu.npz，未核对（没有带 lu.npz 的运行目录：先运行 bench_deep.py --market DE --base tft_sg --period test --save-lu）,
+DE,tcn_full,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+DE,tcn_full,任务 32：OQT 四族全部配置,1.7763568394002505e-15,一致,133.0
+DE,tcn_full,任务 29：aci,2.444401613524225e-16,一致,
+DE,tcn_full,任务 29：agaci,1.2688215899154922e-16,一致,
+DE,tcn_full,lu.npz,,无 lu.npz，未核对（没有带 lu.npz 的运行目录：先运行 bench_deep.py --market DE --base tcn_full --period test --save-lu）,
+DE,mlp_full,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+DE,mlp_full,任务 32：OQT 四族全部配置,1.7763568394002505e-15,一致,133.0
+DE,mlp_full,任务 29：aci,1.7763568394002505e-15,一致,
+DE,mlp_full,任务 29：agaci,2.1123267236850881e-16,一致,
+DE,mlp_full,lu.npz,,无 lu.npz，未核对（没有带 lu.npz 的运行目录：先运行 bench_deep.py --market DE --base mlp_full --period test --save-lu）,
+ES,lear_qra,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+ES,lear_qra,任务 32：OQT 四族全部配置,8.881784197001252e-16,一致,133.0
+ES,lear_qra,任务 29：aci,0.0,一致,
+ES,lear_qra,任务 29：agaci,1.3482874027245963e-16,一致,
+ES,lear_qra,lu.npz,,无 lu.npz，未核对（没有带 lu.npz 的运行目录：先运行 bench_deep.py --market ES --base lear_qra --period test --save-lu）,
+ES,ddnn_jsu,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+ES,ddnn_jsu,任务 32：OQT 四族全部配置,1.7763568394002505e-15,一致,133.0
+ES,ddnn_jsu,任务 29：aci,0.0,一致,
+ES,ddnn_jsu,任务 29：agaci,0.0,一致,
+ES,ddnn_jsu,lu.npz,,无 lu.npz，未核对（没有带 lu.npz 的运行目录：先运行 bench_deep.py --market ES --base ddnn_jsu --period test --save-lu）,
+ES,tft_full,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+ES,tft_full,任务 32：OQT 四族全部配置,8.881784197001252e-16,一致,133.0
+ES,tft_full,任务 29：aci,1.6885105062943407e-16,一致,
+ES,tft_full,任务 29：agaci,1.706718561506018e-16,一致,
+ES,tft_full,lu.npz：rolling_cqr_asym,0.0,一致,
+ES,tft_full,lu.npz：aci_asym,0.0,一致,
+ES,tft_full,lu.npz：brusaferri,0.0,一致,
+ES,tft_full,lu.npz：cpid_tuned,0.0,一致,
+ES,tft_sg,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+ES,tft_sg,任务 32：OQT 四族全部配置,8.881784197001252e-16,一致,133.0
+ES,tft_sg,任务 29：aci,0.0,一致,
+ES,tft_sg,任务 29：agaci,0.0,一致,
+ES,tft_sg,lu.npz,,无 lu.npz，未核对（没有带 lu.npz 的运行目录：先运行 bench_deep.py --market ES --base tft_sg --period test --save-lu）,
+ES,tcn_full,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+ES,tcn_full,任务 32：OQT 四族全部配置,1.7763568394002505e-15,一致,133.0
+ES,tcn_full,任务 29：aci,1.7763568394002505e-15,一致,
+ES,tcn_full,任务 29：agaci,8.881784197001252e-16,一致,
+ES,tcn_full,lu.npz,,无 lu.npz，未核对（没有带 lu.npz 的运行目录：先运行 bench_deep.py --market ES --base tcn_full --period test --save-lu）,
+ES,mlp_full,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+ES,mlp_full,任务 32：OQT 四族全部配置,1.7763568394002505e-15,一致,133.0
+ES,mlp_full,任务 29：aci,1.7763568394002505e-15,一致,
+ES,mlp_full,任务 29：agaci,1.5647733053072402e-16,一致,
+ES,mlp_full,lu.npz,,无 lu.npz，未核对（没有带 lu.npz 的运行目录：先运行 bench_deep.py --market ES --base mlp_full --period test --save-lu）,
+FR,lear_qra,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+FR,lear_qra,任务 32：OQT 四族全部配置,8.881784197001252e-16,一致,133.0
+FR,lear_qra,任务 29：aci,0.0,一致,
+FR,lear_qra,任务 29：agaci,0.0,一致,
+FR,lear_qra,lu.npz,,无 lu.npz，未核对（没有带 lu.npz 的运行目录：先运行 bench_deep.py --market FR --base lear_qra --period test --save-lu）,
+FR,tft_full,lag1：γ_lag = 0 与 hour_only,0.0,一致,
+FR,tft_full,任务 32：OQT 四族全部配置,1.7763568394002505e-15,一致,133.0
+FR,tft_full,任务 29：aci,2.3899225051403543e-16,一致,
+FR,tft_full,任务 29：agaci,1.22645734038035e-16,一致,
+FR,tft_full,lu.npz：rolling_cqr_asym,0.0,一致,
+FR,tft_full,lu.npz：aci_asym,0.0,一致,
+FR,tft_full,lu.npz：brusaferri,0.0,一致,
+FR,tft_full,lu.npz：cpid_tuned,0.0,一致,

@@ -1,0 +1,69 @@
+{
+  "market": "BE",
+  "bases": [
+    "lear_qra",
+    "tft_full"
+  ],
+  "per_base": {
+    "lear_qra": {
+      "C1": {
+        "aci_default_delta_pp": 8.92383408125798,
+        "aci_tuned_delta_pp": 8.915628487482866,
+        "holds": true
+      },
+      "C2": {
+        "R_IS_delta_pp": 4.946149861258572,
+        "R_COV_delta_pp": -1.231088063259897,
+        "R_COV_cost_pct": 50.81850493683593,
+        "holds": true
+      },
+      "C3": {
+        "R_B3_delta_pp": 2.325137200964927,
+        "R_B3_cost_pct": 1.5809691791752734,
+        "holds": true
+      },
+      "C4": {
+        "lag_delta_pp": 1.1152842895092898,
+        "is_diff_pct": -0.7664830841490833,
+        "is_diff_lo": -1.2098273820830054,
+        "is_diff_hi": -0.3752499552158439,
+        "holds": true
+      }
+    },
+    "tft_full": {
+      "C1": {
+        "aci_default_delta_pp": 7.307001409155555,
+        "aci_tuned_delta_pp": 5.166549672404071,
+        "holds": true
+      },
+      "C2": {
+        "R_IS_delta_pp": 3.4386623034559833,
+        "R_COV_delta_pp": -0.8119924418397956,
+        "R_COV_cost_pct": 15.721224418254254,
+        "holds": true
+      },
+      "C3": {
+        "R_B3_delta_pp": 0.934208886431591,
+        "R_B3_cost_pct": 1.2926985412468284,
+        "holds": true
+      },
+      "C4": {
+        "lag_delta_pp": -0.42739861038150473,
+        "is_diff_pct": -0.8333395349648942,
+        "is_diff_lo": -1.6628845900506453,
+        "is_diff_hi": -0.0512059388598879,
+        "holds": true
+      }
+    }
+  },
+  "holds": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+  },
+  "n_holds": 4,
+  "complete": true,
+  "rule": "R138：每个假设要求 LEAR-QRA 与 TFT 同时满足；R138a 规定无论结果如何都报告",
+  "hour_step_from": "DE"
+}

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Large or local data (rebuilt by the scripts)
+data/raw/
+data/processed/
+data/cache/
+data/oot/
+data/meta/
+*.npz
+!results/t33_benchmark_frontier/fig1_window_*.npz
+*.parquet
+*.log
+nohup.out
+
+# Internal notes and run instructions (not distributed)
+docs/
+RUN_*.md
+append_protocol_*.md
+
+# Generated figures
+figures/

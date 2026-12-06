@@ -1,0 +1,13 @@
+{
+  "branch": "A",
+  "k": 12,
+  "c": 0.21891794249703223,
+  "c_cf": 0.4576260827657441,
+  "P1_holds": false,
+  "rule2_wording": "report rule by rule",
+  "L_variant": "L+",
+  "l": -0.6070505744434185,
+  "L3_clause": false,
+  "k_L": 13,
+  "conservative_holds": false
+}

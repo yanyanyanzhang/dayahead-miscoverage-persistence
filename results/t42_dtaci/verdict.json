@@ -1,0 +1,9 @@
+{
+  "n": 14,
+  "median_delta_pp": 5.776321208371579,
+  "k_abs_le_2": 0,
+  "median_is_diff_pct": 0.3129367545273154,
+  "median_coverage_pct": 90.23961575614467,
+  "holds": false,
+  "rule": "R156 (a)"
+}

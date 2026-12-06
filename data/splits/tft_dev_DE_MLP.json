@@ -1,0 +1,233 @@
+{
+  "market": "DE",
+  "kind": "MLP",
+  "info_set": "snapshot",
+  "chosen": {
+    "lookback": 168,
+    "heads": 4,
+    "lam": 0.05,
+    "price_transform": false,
+    "revin": true,
+    "d": 32,
+    "dropout": 0.2,
+    "lr": 0.0003
+  },
+  "pipeline": "aa0aa3415c",
+  "criterion": "mean pinball over 7 quantiles, original scale, 2020H1, mean of 3 seeds",
+  "fit": [
+    "2015-04-01",
+    "2019-09-30"
+  ],
+  "val": [
+    "2019-10-01",
+    "2019-12-31"
+  ],
+  "eval": [
+    "2020-01-01",
+    "2020-06-30"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "seeds_stage2": null,
+  "stages": {
+    "stage1": [
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "d": 32,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.8941847400913391,
+        "pinball_sd": 0.009612084530956607,
+        "cov90": 0.8422257842912755,
+        "best_epoch": 37.333333333333336
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "d": 128,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.9000245857655088,
+        "pinball_sd": 0.019325491341592352,
+        "cov90": 0.7999389359590872,
+        "best_epoch": 18.0
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "d": 64,
+          "dropout": 0.2,
+          "lr": 0.0003
+        },
+        "pinball": 0.9067753429590009,
+        "pinball_sd": 0.036400999478264195,
+        "cov90": 0.8323792076940691,
+        "best_epoch": 18.666666666666668
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "d": 32,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.9134485923412221,
+        "pinball_sd": 0.019261084068037657,
+        "cov90": 0.8144416456759025,
+        "best_epoch": 31.333333333333332
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "d": 64,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.9175471969913956,
+        "pinball_sd": 0.01649173253283215,
+        "cov90": 0.8336004885123273,
+        "best_epoch": 13.333333333333334
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "d": 64,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.9332538802753342,
+        "pinball_sd": 0.024426161061109956,
+        "cov90": 0.8288680253415771,
+        "best_epoch": 14.333333333333334
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "d": 32,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 0.9380741704634449,
+        "pinball_sd": 0.00596617721580026,
+        "cov90": 0.8488664987405542,
+        "best_epoch": 19.666666666666668
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "d": 32,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.9407168653708275,
+        "pinball_sd": 0.013872406159095687,
+        "cov90": 0.818105488130677,
+        "best_epoch": 11.666666666666666
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "d": 128,
+          "dropout": 0.1,
+          "lr": 0.0003
+        },
+        "pinball": 0.9528501045527169,
+        "pinball_sd": 0.0413003797363935,
+        "cov90": 0.7778795511792994,
+        "best_epoch": 10.666666666666666
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "d": 128,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.9582289575437367,
+        "pinball_sd": 0.025643026718798995,
+        "cov90": 0.7891000686970461,
+        "best_epoch": 10.333333333333334
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "d": 64,
+          "dropout": 0.1,
+          "lr": 0.001
+        },
+        "pinball": 0.9785906920951687,
+        "pinball_sd": 0.026600540465603662,
+        "cov90": 0.7662010533547058,
+        "best_epoch": 15.666666666666666
+      },
+      {
+        "cfg": {
+          "lookback": 168,
+          "heads": 4,
+          "lam": 0.05,
+          "price_transform": false,
+          "revin": true,
+          "d": 128,
+          "dropout": 0.2,
+          "lr": 0.001
+        },
+        "pinball": 1.0010061141587643,
+        "pinball_sd": 0.054225186548579336,
+        "cov90": 0.7762766201053356,
+        "best_epoch": 13.0
+      }
+    ]
+  },
+  "frozen_at": "2026-09-29T17:12:28",
+  "note": "v9.4 R31：网络开发期选参结果；写出后不改写"
+}
