@@ -25,5 +25,3 @@ docs/
 RUN_*.md
 append_protocol_*.md
 
-# Generated figures
-figures/
